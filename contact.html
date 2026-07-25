@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — 2Gen Media</title>
+  <meta name="description" content="Get in touch with 2Gen Media about your next video, web or brand project." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@200;300;400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="pages.css" />
+</head>
+<body>
+
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+
+  <header class="nav" id="nav">
+    <a href="index.html" class="nav__logo"><img src="2-removebg-preview.png" alt="2Gen Media logo" /></a>
+    <button class="nav__toggle" aria-expanded="false" aria-label="Open menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <nav class="nav__links">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="about.html">About</a>
+      <a href="assets.html">Library</a>
+    </nav>
+    <a href="contact.html" class="nav__cta" data-hover>Start a project</a>
+    <div class="nav__mobile" aria-hidden="true">
+      <nav class="nav__mobile-links">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="about.html">About</a>
+        <a href="assets.html">Library</a>
+      </nav>
+      <a href="contact.html" class="btn btn--solid nav__mobile-cta" data-hover>Start a project</a>
+    </div>
+  </header>
+
+  <!-- ================= PAGE HERO ================= -->
+  <section class="page-hero">
+    <span class="section-tag">✦ (01) — GET IN TOUCH</span>
+    <h1 class="page-hero__title">Let's build something<br />worth <em>talking about.</em></h1>
+    <p class="page-hero__sub">Tell us a bit about your brand and what you're
+      trying to grow. A dedicated creative will get back to you — usually
+      within one working day.</p>
+  </section>
+
+  <!-- ================= FORM + INFO ================= -->
+  <section class="contact-grid">
+    <form class="form" id="contactForm">
+      <div class="form__row">
+        <div class="field">
+          <label for="name">Full name</label>
+          <input type="text" id="name" name="name" placeholder="Jordan Lee" required />
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="jordan@company.com" required />
+        </div>
+      </div>
+
+      <div class="form__row">
+        <div class="field">
+          <label for="company">Company <span style="opacity:.5;">(optional)</span></label>
+          <input type="text" id="company" name="company" placeholder="Your company" />
+        </div>
+        <div class="field">
+          <label for="project">Project type</label>
+          <select id="project" name="project">
+            <option value="">Select one</option>
+            <option value="video">AI Video Ads</option>
+            <option value="web">Web Development</option>
+            <option value="brand">Brand Identity</option>
+            <option value="social">Social Media Design</option>
+            <option value="other">Something else</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="budget">Estimated budget</label>
+        <select id="budget" name="budget">
+          <option value="">Select a range</option>
+          <option value="under-2k">Under $2,000</option>
+          <option value="2-5k">$2,000 – $5,000</option>
+          <option value="5-15k">$5,000 – $15,000</option>
+          <option value="15k-plus">$15,000+</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="message">Project details</label>
+        <textarea id="message" name="message" placeholder="What are you trying to build or grow?" required></textarea>
+      </div>
+
+      <button type="submit" class="btn btn--solid" data-hover>Send message</button>
+      <p class="form__note">This is a preview form and isn't connected to a
+        backend yet. To reach us directly, email
+        <a href="mailto:hello@2genmedia.com" data-hover>hello@2genmedia.com</a>.</p>
+    </form>
+
+    <aside class="contact-info">
+      <a href="mailto:hello@2genmedia.com" class="info-card" style="background:transparent;border:1px solid var(--stroke);" data-hover>
+        <span class="info-card__icon" style="background:rgba(0,74,173,.08);color:var(--blue);">✉</span>
+        <span><small style="color:var(--ink-soft);">EMAIL</small><b style="color:var(--ink);">hello@2genmedia.com</b></span>
+      </a>
+      <div class="info-card" style="background:transparent;border:1px solid var(--stroke);">
+        <span class="info-card__icon" style="background:rgba(0,74,173,.08);color:var(--blue);">◎</span>
+        <span><small style="color:var(--ink-soft);">STUDIO</small><b style="color:var(--ink);">Remote-first — worldwide</b></span>
+      </div>
+      <div class="info-card" style="background:transparent;border:1px solid var(--stroke);">
+        <span class="info-card__icon" style="background:rgba(0,74,173,.08);color:var(--blue);">⚡</span>
+        <span><small style="color:var(--ink-soft);">RESPONSE TIME</small><b style="color:var(--ink);">Within one working day</b></span>
+      </div>
+      <div class="info-card" style="background:transparent;border:1px solid var(--stroke);">
+        <span class="info-card__icon" style="background:rgba(0,74,173,.08);color:var(--blue);">◆</span>
+        <span><small style="color:var(--ink-soft);">SOCIAL</small><b style="color:var(--ink);">@2genmedia — everywhere</b></span>
+      </div>
+    </aside>
+  </section>
+
+  <!-- ================= FAQ ================= -->
+  <section class="faq">
+    <span class="section-tag">✦ (02) — BEFORE YOU WRITE IN</span>
+    <h2 class="section-title" style="margin-bottom:20px;">A few quick <em>answers.</em></h2>
+
+    <div class="faq-item">
+      <div class="faq-item__q"><h3>How fast can you turn around a video ad?</h3><span class="faq-item__icon">+</span></div>
+      <p class="faq-item__a">Most AI video ads ship within 48 hours of an approved brief. Larger campaigns with multiple cuts typically take 1–2 weeks.</p>
+    </div>
+    <div class="faq-item">
+      <div class="faq-item__q"><h3>Do you work with brands outside your portfolio's industries?</h3><span class="faq-item__icon">+</span></div>
+      <p class="faq-item__a">Yes — the categories in our portfolio are a sample, not a limit. We've worked across retail, hospitality, SaaS, real estate and more.</p>
+    </div>
+    <div class="faq-item">
+      <div class="faq-item__q"><h3>What do you need from me to get started?</h3><span class="faq-item__icon">+</span></div>
+      <p class="faq-item__a">A short brief, any brand assets you already have, and a rough budget range. We'll follow up with a proposal within one working day.</p>
+    </div>
+    <div class="faq-item">
+      <div class="faq-item__q"><h3>Can I request a custom asset from the library?</h3><span class="faq-item__icon">+</span></div>
+      <p class="faq-item__a">Absolutely — mention it in your message and we'll point you to an existing resource or build something specific to your project.</p>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <a href="index.html" class="footer__logo">2GEN<span>MEDIA</span></a>
+        <p>Cinematic AI video ads, high-impact websites and brand systems for
+          businesses ready to grow.</p>
+      </div>
+      <nav class="footer__cols">
+        <div class="footer__col">
+          <h4>Company</h4>
+          <a href="about.html" data-hover>About</a>
+          <a href="portfolio.html" data-hover>Work</a>
+          <a href="about.html#values" data-hover>Why Us</a>
+          <a href="index.html#testimonials" data-hover>Testimonials</a>
+        </div>
+        <div class="footer__col">
+          <h4>Services</h4>
+          <a href="services.html" data-hover>AI Video Ads</a>
+          <a href="services.html" data-hover>Web Development</a>
+          <a href="services.html" data-hover>Brand Identity</a>
+          <a href="services.html" data-hover>Social Design</a>
+        </div>
+        <div class="footer__col">
+          <h4>Library</h4>
+          <a href="assets.html" data-hover>AI Prompts</a>
+          <a href="assets.html" data-hover>Video Assets</a>
+          <a href="assets.html" data-hover>Templates</a>
+          <a href="assets.html" data-hover>Asset Packs</a>
+        </div>
+        <div class="footer__col">
+          <h4>Social</h4>
+          <a href="#" data-hover>Instagram</a>
+          <a href="#" data-hover>LinkedIn</a>
+          <a href="#" data-hover>YouTube</a>
+          <a href="#" data-hover>Behance</a>
+        </div>
+      </nav>
+    </div>
+    <div class="footer__name" data-split>2GEN MEDIA</div>
+    <div class="footer__bar">
+      <span>© 2026 2Gen Media. All rights reserved.</span>
+      <span>Creative agency — worldwide</span>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="pages.js"></script>
+  <script>
+    window.addEventListener("load", () => {
+      runBoot([
+        { fn: initCursor, label: "initCursor" },
+        { fn: initNav, label: "initNav" },
+        { fn: initGenericReveals, label: "initGenericReveals" },
+        { fn: initContactForm, label: "initContactForm" },
+        { fn: initFaq, label: "initFaq" },
+        { fn: initFooterName, label: "initFooterName" }
+      ]);
+      safeInit(initResizeRecovery, "initResizeRecovery");
+      safeInit(() => ScrollTrigger.refresh(), "ScrollTrigger.refresh");
+    });
+  </script>
+</body>
+</html>

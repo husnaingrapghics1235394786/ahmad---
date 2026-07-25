@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2Gen Media — Creative Agency</title>
+  <meta name="description" content="2Gen Media — a creative agency crafting AI Cinematic Video Ads, web experiences, and brand systems that make businesses grow." />
+
+  <!-- Fonts: Anton (bold condensed headings) + Poppins (thin circular body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@200;300;400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ================= PRELOADER ================= -->
+  <div class="preloader" id="preloader">
+    <div class="preloader__inner">
+      <div class="preloader__count"><span id="preCount">0</span><em>%</em></div>
+      <div class="preloader__brand">
+        <span class="preloader__word" data-word="1">2GEN</span>
+        <span class="preloader__word" data-word="2">MEDIA</span>
+      </div>
+      <div class="preloader__tag">CREATIVE AGENCY</div>
+    </div>
+    <div class="preloader__bar"><span id="preBar"></span></div>
+    <!-- curtain panels -->
+    <div class="curtain"><i></i><i></i><i></i><i></i><i></i></div>
+  </div>
+
+  <!-- ================= CUSTOM CURSOR ================= -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+
+  <!-- ================= NAV ================= -->
+  <header class="nav" id="nav">
+    <a href="#top" class="nav__logo"><img src="2-removebg-preview.png" alt="2Gen Media logo" /></a>
+    <button class="nav__toggle" aria-expanded="false" aria-label="Open menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <nav class="nav__links">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="about.html">About</a>
+      <a href="assets.html">Library</a>
+    </nav>
+    <a href="contact.html" class="nav__cta" data-hover>Start a project</a>
+    <div class="nav__mobile" aria-hidden="true">
+      <nav class="nav__mobile-links">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="about.html">About</a>
+        <a href="assets.html">Library</a>
+      </nav>
+      <a href="contact.html" class="btn btn--solid nav__mobile-cta" data-hover>Start a project</a>
+    </div>
+  </header>
+
+  <!-- ================= HERO ================= -->
+  <section class="hero" id="top">
+    <div class="hero__grid"></div>
+    <div class="hero__inner">
+      <div class="hero__eyebrow">
+        <span class="dot"></span> AI-POWERED CREATIVE STUDIO
+      </div>
+      <h1 class="hero__title">
+        <span class="line"><span>AI CINEMATIC</span></span>
+        <span class="line"><span>VIDEO <em>ADS</em></span></span>
+      </h1>
+      <p class="hero__sub">
+        We build scroll-stopping cinematic ads, high-impact websites and brand
+        systems for businesses ready to grow.
+      </p>
+      <div class="hero__actions">
+        <a href="services.html" class="btn btn--solid" data-hover>Explore services</a>
+        <a href="portfolio.html" class="btn btn--ghost" data-hover>See our work</a>
+      </div>
+    </div>
+
+    <!-- right-side showreel card -->
+    <aside class="hero__visual" aria-hidden="true">
+      <div class="showreel" data-hover>
+        <div class="showreel__screen">
+          <span class="showreel__badge">● LIVE</span>
+          <button class="showreel__play" aria-label="Play showreel">▶</button>
+          <div class="showreel__label">2GEN — SHOWREEL 2026</div>
+        </div>
+        <div class="showreel__meta">
+          <div><b>AI</b><span>Cinematic</span></div>
+          <div><b>4K</b><span>Delivery</span></div>
+          <div><b>48h</b><span>Turnaround</span></div>
+        </div>
+      </div>
+      <div class="hero__chip hero__chip--1">✦ Trusted by 300+ brands</div>
+      <div class="hero__chip hero__chip--2">★ 4.9 avg rating</div>
+    </aside>
+    <div class="hero__scroll" style="visibility: hidden;">SCROLL <span></span></div>
+  </section>
+
+  <!-- ================= MARQUEE (dual layer) ================= -->
+  <section class="marquee" aria-hidden="true">
+    <div class="marquee__row" data-dir="1">
+      <div class="marquee__track">
+        <span>VIDEO ADS</span><i>•</i><span>WEB DEV</span><i>•</i><span>BRANDING</span><i>•</i>
+        <span>STRATEGY</span><i>•</i><span>DESIGN</span><i>•</i>
+        <span>VIDEO ADS</span><i>•</i><span>WEB DEV</span><i>•</i><span>BRANDING</span><i>•</i>
+        <span>STRATEGY</span><i>•</i><span>DESIGN</span><i>•</i>
+      </div>
+    </div>
+    <div class="marquee__row marquee__row--ghost" data-dir="-1">
+      <div class="marquee__track">
+        <span>CREATIVE</span><i>•</i><span>DIRECTION</span><i>•</i><span>CONTENT</span><i>•</i>
+        <span>SOCIAL</span><i>•</i><span>MOTION</span><i>•</i>
+        <span>CREATIVE</span><i>•</i><span>DIRECTION</span><i>•</i><span>CONTENT</span><i>•</i>
+        <span>SOCIAL</span><i>•</i><span>MOTION</span><i>•</i>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= MANIFESTO (word reveal) ================= -->
+  <section class="manifesto" id="about">
+    <span class="section-tag">✦ (01) — WHO WE ARE</span>
+    <h2 class="manifesto__text reveal-words">
+      A design-driven studio delivering cinematic AI video ads, refined digital
+      systems and high-impact brand experiences shaped by strategy &amp; craft.
+    </h2>
+  </section>
+
+  <!-- ================= TRUSTED-BY LOGO SLIDER ================= -->
+  <section class="trusted" aria-label="Companies that trust us">
+    <p class="trusted__label">✦ Companies that trust us</p>
+    <div class="trusted__viewport">
+      <div class="trusted__track" id="trustedTrack">
+        <span class="logo">NOVA</span>
+        <span class="logo">LUMEN</span>
+        <span class="logo">FOUNDRY</span>
+        <span class="logo">PULSE</span>
+        <span class="logo">ATLAS</span>
+        <span class="logo">VERTEX</span>
+        <span class="logo">ORBIT</span>
+        <span class="logo">HALCYON</span>
+        <!-- duplicate for seamless loop -->
+        <span class="logo">NOVA</span>
+        <span class="logo">LUMEN</span>
+        <span class="logo">FOUNDRY</span>
+        <span class="logo">PULSE</span>
+        <span class="logo">ATLAS</span>
+        <span class="logo">VERTEX</span>
+        <span class="logo">ORBIT</span>
+        <span class="logo">HALCYON</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SERVICES (pinned stack) ================= -->
+  <section class="services" id="services">
+    <div class="services__head">
+      <span class="section-tag">✦ (02) — WHAT WE DO</span>
+      <h2 class="section-title">Services built<br />to make you <em>grow.</em></h2>
+    </div>
+
+    <div class="cards" id="cards">
+      <!-- primary / highlighted -->
+      <article class="card card--primary" data-index="01">
+        <div class="card__num">01</div>
+        <div class="card__body">
+          <span class="card__flag">★ FLAGSHIP SERVICE</span>
+          <h3 class="card__title">AI Cinematic<br />Video Ads</h3>
+          <p class="card__desc">Story-driven, AI-crafted video ads engineered to
+            stop the scroll and convert — from concept to final cut.</p>
+          <ul class="card__list">
+            <li>Concept &amp; scripting</li><li>AI generation</li>
+            <li>Editing &amp; sound</li><li>Ad-ready delivery</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="card" data-index="02">
+        <div class="card__num">02</div>
+        <div class="card__body">
+          <span class="card__flag">CORE SERVICE</span>
+          <h3 class="card__title">Web<br />Development</h3>
+          <p class="card__desc">Fast, animated, conversion-focused websites built
+            on modern stacks and pixel-perfect design.</p>
+          <ul class="card__list">
+            <li>Landing pages</li><li>Web apps</li>
+            <li>E-commerce</li><li>Motion &amp; interaction</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="card" data-index="03">
+        <div class="card__num">03</div>
+        <div class="card__body">
+          <span class="card__flag">BRAND</span>
+          <h3 class="card__title">Brand<br />Identity</h3>
+          <p class="card__desc">Logos, systems and guidelines that make your
+            business unmistakable across every touchpoint.</p>
+          <ul class="card__list">
+            <li>Logo &amp; marks</li><li>Visual systems</li>
+            <li>Guidelines</li><li>Brand voice</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="card" data-index="04">
+        <div class="card__num">04</div>
+        <div class="card__body">
+          <span class="card__flag">SOCIAL</span>
+          <h3 class="card__title">Social Media<br />Design</h3>
+          <p class="card__desc">Thumb-stopping post and campaign design that keeps
+            your feed consistent and on-brand.</p>
+          <ul class="card__list">
+            <li>Post design</li><li>Campaigns</li>
+            <li>Carousels</li><li>Templates</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="card" data-index="05">
+        <div class="card__num">05</div>
+        <div class="card__body">
+          <span class="card__flag">CREATIVE</span>
+          <h3 class="card__title">Graphic<br />Design</h3>
+          <p class="card__desc">Print, digital and everything between — crafted
+            with a sharp eye for hierarchy and detail.</p>
+          <ul class="card__list">
+            <li>Print &amp; digital</li><li>Illustration</li>
+            <li>Packaging</li><li>Collateral</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="card" data-index="06">
+        <div class="card__num">06</div>
+        <div class="card__body">
+          <span class="card__flag">GROWTH</span>
+          <h3 class="card__title">Digital<br />Marketing</h3>
+          <p class="card__desc">Data-backed campaigns and content strategy that
+            turn attention into measurable growth.</p>
+          <ul class="card__list">
+            <li>Paid ads</li><li>Content strategy</li>
+            <li>SEO basics</li><li>Analytics</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ================= WORK -->
+  <section class="work" id="work">
+    <div class="work__intro">
+      <div class="work__intro-top">
+        <span class="section-tag">✦ (03) — SELECTED WORK</span>
+        <a href="portfolio.html" class="btn btn--solid work__cta" data-hover>View more</a>
+      </div>
+      <h2 class="section-title">Recent<br /><em>projects.</em></h2>
+      <p class="work__sub">A clean showcase of cinematic ads, websites and brand systems that feel sharp, refined and easy to explore.</p>
+    </div>
+
+    <div class="work__grid">
+      <article class="proj" data-modal="m1">
+        <div class="proj__img" data-c="1"><span class="proj__hint">View project ↗</span></div>
+        <div class="proj__meta"><h4>Nova — AI Ad Campaign</h4><span>Video Ads</span></div>
+      </article>
+      <article class="proj" data-modal="m2">
+        <div class="proj__img" data-c="2"><span class="proj__hint">View project ↗</span></div>
+        <div class="proj__meta"><h4>Lumen Studio</h4><span>Web Development</span></div>
+      </article>
+      <article class="proj" data-modal="m3">
+        <div class="proj__img" data-c="3"><span class="proj__hint">View project ↗</span></div>
+        <div class="proj__meta"><h4>Foundry Co.</h4><span>Brand Identity</span></div>
+      </article>
+      <article class="proj" data-modal="m4">
+        <div class="proj__img" data-c="4"><span class="proj__hint">View project ↗</span></div>
+        <div class="proj__meta"><h4>Pulse Social</h4><span>Social Design</span></div>
+      </article>
+      <article class="proj" data-modal="m5">
+        <div class="proj__img" data-c="5"><span class="proj__hint">View project ↗</span></div>
+        <div class="proj__meta"><h4>Atlas Retail</h4><span>Marketing</span></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ================= WORK MODALS ================= -->
+  <div class="modal" id="m1" aria-hidden="true">
+    <div class="modal__backdrop" data-close></div>
+    <div class="modal__box" role="dialog" aria-modal="true" aria-label="Nova — AI Ad Campaign">
+      <button class="modal__x" data-close aria-label="Close">✕</button>
+      <div class="modal__media modal__media--video">
+        <video controls playsinline preload="metadata" poster="https://picsum.photos/seed/novaad/900/650">
+          <source src="assets/nova-ad.mp4" type="video/mp4" />
+          Your browser does not support the video tag.
+        </video>
+      </div>
+      <div class="modal__info">
+        <span class="modal__tag">Video Ads</span>
+        <h3>Nova — AI Ad Campaign</h3>
+        <p>A cinematic, AI-crafted product ad built to stop the scroll and convert —
+          concept, generation, edit and sound in one sprint.</p>
+        <div class="modal__stats">
+          <div><b>+112%</b><span>Click-through</span></div>
+          <div><b>4K</b><span>Delivery</span></div>
+          <div><b>48h</b><span>Turnaround</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal" id="m2" aria-hidden="true">
+    <div class="modal__backdrop" data-close></div>
+    <div class="modal__box" role="dialog" aria-modal="true" aria-label="Lumen Studio">
+      <button class="modal__x" data-close aria-label="Close">✕</button>
+      <div class="modal__media"><img class="modal__shot" src="https://picsum.photos/seed/lumenweb/900/700" alt="Lumen Studio website" /></div>
+      <div class="modal__info">
+        <span class="modal__tag">Web Development</span>
+        <h3>Lumen Studio</h3>
+        <p>A fast, animated portfolio site with a custom CMS and scroll-driven
+          motion — rebuilt from brand to launch in three weeks.</p>
+        <ul class="spec">
+          <li><span>Stack</span><b>Next.js · GSAP · Sanity</b></li>
+          <li><span>Performance</span><b>98 / 100 Lighthouse</b></li>
+          <li><span>Timeline</span><b>3 weeks</b></li>
+          <li><span>Scope</span><b>Design + Build + CMS</b></li>
+        </ul>
+        <a href="https://example.com" target="_blank" rel="noopener" class="btn btn--solid" data-hover>Visit live site ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal" id="m3" aria-hidden="true">
+    <div class="modal__backdrop" data-close></div>
+    <div class="modal__box" role="dialog" aria-modal="true" aria-label="Foundry Co.">
+      <button class="modal__x" data-close aria-label="Close">✕</button>
+      <div class="modal__media"><img class="modal__shot" src="https://picsum.photos/seed/foundrybrand/900/700" alt="Foundry Co. brand identity" /></div>
+      <div class="modal__info">
+        <span class="modal__tag">Brand Identity</span>
+        <h3>Foundry Co.</h3>
+        <p>A complete identity system — logo, type, colour and guidelines — for a
+          modern manufacturing brand.</p>
+        <div class="modal__stats">
+          <div><b>Logo</b><span>& marks</span></div>
+          <div><b>Type</b><span>System</span></div>
+          <div><b>Guide</b><span>48 pages</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal" id="m4" aria-hidden="true">
+    <div class="modal__backdrop" data-close></div>
+    <div class="modal__box" role="dialog" aria-modal="true" aria-label="Pulse Social">
+      <button class="modal__x" data-close aria-label="Close">✕</button>
+      <div class="modal__media"><img class="modal__shot" src="https://picsum.photos/seed/pulsesocial/900/700" alt="Pulse Social campaign design" /></div>
+      <div class="modal__info">
+        <span class="modal__tag">Social Design</span>
+        <h3>Pulse Social</h3>
+        <p>A month of thumb-stopping post and campaign design, kept consistent
+          across every channel.</p>
+        <div class="modal__stats">
+          <div><b>120+</b><span>Posts</span></div>
+          <div><b>6</b><span>Campaigns</span></div>
+          <div><b>+38%</b><span>Engagement</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal" id="m5" aria-hidden="true">
+    <div class="modal__backdrop" data-close></div>
+    <div class="modal__box" role="dialog" aria-modal="true" aria-label="Atlas Retail">
+      <button class="modal__x" data-close aria-label="Close">✕</button>
+      <div class="modal__media"><img class="modal__shot" src="https://picsum.photos/seed/atlasretail/900/700" alt="Atlas Retail marketing" /></div>
+      <div class="modal__info">
+        <span class="modal__tag">Marketing</span>
+        <h3>Atlas Retail</h3>
+        <p>A data-backed paid + content strategy that turned attention into
+          measurable growth.</p>
+        <div class="modal__stats">
+          <div><b>+300%</b><span>Conversions</span></div>
+          <div><b>3.2x</b><span>ROAS</span></div>
+          <div><b>90d</b><span>Sprint</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section class="why" id="why">
+    <div class="why__top">
+      <div class="why__left">
+        <span class="section-tag section-tag--light">✦ (04) — WHY US</span>
+        <h2 class="why__title">Built for<br />your <em>success.</em></h2>
+        <p class="why__sub">From idea to launch, we move fast and stay personal —
+          every detail, every step.</p>
+      </div>
+
+      <div class="why__cards">
+        <!-- chat card -->
+        <div class="chat">
+          <div class="chat__day">Today 17:01</div>
+          <div class="bubble in">Hey hey!</div>
+          <div class="bubble in">Love the designs 💚</div>
+          <div class="bubble in">Can we tweak the hero?</div>
+          <div class="chat__day">Today 17:02</div>
+          <div class="bubble out">Sure</div>
+          <div class="bubble out">We'll update it shortly</div>
+          <div class="bubble in">Perfect! ✦</div>
+        </div>
+        <!-- portrait card -->
+        <div class="portrait"><div class="portrait__img"></div></div>
+      </div>
+    </div>
+
+    <div class="stats" id="stats">
+      <div class="stat"><span class="stat__num" data-to="20">0</span><p>Projects completed</p></div>
+      <div class="stat"><span class="stat__num" data-to="300" data-suffix="+">0</span><p>Clients worldwide</p></div>
+      <div class="stat"><span class="stat__num" data-to="20" data-suffix="+">0</span><p>Design awards</p></div>
+      <div class="stat"><span class="stat__num" data-to="400" data-suffix="+">0</span><p>Happy customers</p></div>
+      <div class="stat"><span class="stat__num" data-to="300" data-suffix="%">0</span><p>Conversion lift</p></div>
+    </div>
+  </section>
+
+  <!-- ================= TESTIMONIALS ================= -->
+  <section class="tst" id="testimonials">
+    <div class="tst__head">
+      <span class="section-tag">✦ (05) — TESTIMONIALS</span>
+      <h2 class="section-title">Clients who<br /><em>grew with us.</em></h2>
+    </div>
+    <div class="tst__grid">
+      <figure class="tst__card">
+        <div class="tst__stars">★★★★★</div>
+        <blockquote>The AI video ad 2Gen produced doubled our click-through rate in the first week. Genuinely cinematic work.</blockquote>
+        <figcaption>
+          <span class="tst__avatar">NK</span>
+          <span class="tst__who"><b>Nadia Khan</b><small>Founder, Nova Skincare</small></span>
+        </figcaption>
+      </figure>
+      <figure class="tst__card tst__card--accent">
+        <div class="tst__stars">★★★★★</div>
+        <blockquote>They rebuilt our site and brand in three weeks. Fast, sharp, and every detail felt considered.</blockquote>
+        <figcaption>
+          <span class="tst__avatar">DM</span>
+          <span class="tst__who"><b>David Mensah</b><small>CEO, Lumen Studio</small></span>
+        </figcaption>
+      </figure>
+      <figure class="tst__card">
+        <div class="tst__stars">★★★★★</div>
+        <blockquote>Working with 2Gen feels like having an in-house creative team — responsive, on-brand, always ahead.</blockquote>
+        <figcaption>
+          <span class="tst__avatar">SR</span>
+          <span class="tst__who"><b>Sara Romano</b><small>CMO, Foundry Co.</small></span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ================= RESOURCE LIBRARY ================= -->
+  <section class="resources" id="resources">
+    <div class="resources__head">
+      <span class="section-tag">✦ (06) — RESOURCE LIBRARY</span>
+      <h2 class="section-title">Free &amp; premium<br /><em>assets.</em></h2>
+      <p class="resources__sub">A growing library of resources to help you create
+        faster — free to start, premium to scale.</p>
+    </div>
+    <div class="resources__grid">
+      <a class="res" href="assets.html" data-hover><span class="res__tag res__tag--free">FREE</span><h3>AI Prompts</h3><p>Battle-tested prompts for cinematic video &amp; design.</p><span class="res__arrow">↗</span></a>
+      <a class="res" href="assets.html" data-hover><span class="res__tag res__tag--free">FREE</span><h3>Video Assets</h3><p>Overlays, transitions and LUTs for your edits.</p><span class="res__arrow">↗</span></a>
+      <a class="res" href="assets.html" data-hover><span class="res__tag res__tag--premium">PREMIUM</span><h3>Templates</h3><p>Editable ad, web &amp; social templates.</p><span class="res__arrow">↗</span></a>
+      <a class="res" href="assets.html" data-hover><span class="res__tag res__tag--premium">PREMIUM</span><h3>Asset Packs</h3><p>Curated digital resource bundles.</p><span class="res__arrow">↗</span></a>
+    </div>
+  </section>
+
+  <!-- ============ LEFT LIGHT-MARGIN ROUNDED SECTION ============ -->
+  <section class="feature">
+    <div class="feature__panel">
+      <div class="feature__margin">
+        <span class="feature__index">✦</span>
+      </div>
+      <div class="feature__content">
+        <span class="section-tag">✦ (07) — THE 2GEN WAY</span>
+        <h2 class="feature__title">One partner for<br />every part of<br />your <em>growth.</em></h2>
+        <p class="feature__text">Strategy, creative and technology under one roof —
+          so your brand stays consistent from the first frame to the final click.</p>
+        <div class="feature__rows">
+          <div class="feature__row"><b>01</b><span>Discovery &amp; strategy</span></div>
+          <div class="feature__row"><b>02</b><span>Creative &amp; production</span></div>
+          <div class="feature__row"><b>03</b><span>Launch &amp; growth</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT / CTA ================= -->
+  <!-- ================= CTA (contained blue panel) ================= -->
+  <section class="cta" id="contact">
+    <div class="cta__panel">
+      <div class="cta__grid">
+        <div class="cta__left">
+          <span class="section-tag section-tag--light">✦ (08) — LET'S TALK</span>
+          <h2 class="cta__title">Ready to make<br />something <em>cinematic?</em></h2>
+          <p class="cta__sub">Tell us your goal and timeline — a dedicated
+            creative gets back to you, usually within one working day.</p>
+          <div class="cta__actions">
+            <a href="contact.html" class="btn btn--light" data-hover>Start a project</a>
+            <a href="portfolio.html" class="btn btn--outline" data-hover>See our work</a>
+          </div>
+        </div>
+        <div class="cta__info">
+          <a href="mailto:hello@2genmedia.com" class="info-card" data-hover>
+            <span class="info-card__icon">✉</span>
+            <span><small>EMAIL</small><b>hello@2genmedia.com</b></span>
+          </a>
+          <div class="info-card">
+            <span class="info-card__icon">◎</span>
+            <span><small>STUDIO</small><b>Remote-first — worldwide</b></span>
+          </div>
+          <div class="info-card">
+            <span class="info-card__icon">⚡</span>
+            <span><small>RESPONSE</small><b>Within one working day</b></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <a href="#top" class="footer__logo">2GEN<span>MEDIA</span></a>
+        <p>Cinematic AI video ads, high-impact websites and brand systems for
+          businesses ready to grow.</p>
+      </div>
+      <nav class="footer__cols">
+        <div class="footer__col">
+          <h4>Company</h4>
+          <a href="about.html" data-hover>About</a>
+          <a href="portfolio.html" data-hover>Work</a>
+          <a href="#why" data-hover>Why Us</a>
+          <a href="#testimonials" data-hover>Testimonials</a>
+        </div>
+        <div class="footer__col">
+          <h4>Services</h4>
+          <a href="services.html" data-hover>AI Video Ads</a>
+          <a href="services.html" data-hover>Web Development</a>
+          <a href="services.html" data-hover>Brand Identity</a>
+          <a href="services.html" data-hover>Social Design</a>
+        </div>
+        <div class="footer__col">
+          <h4>Library</h4>
+          <a href="assets.html" data-hover>AI Prompts</a>
+          <a href="assets.html" data-hover>Video Assets</a>
+          <a href="assets.html" data-hover>Templates</a>
+          <a href="assets.html" data-hover>Asset Packs</a>
+        </div>
+        <div class="footer__col">
+          <h4>Social</h4>
+          <a href="#" data-hover>Instagram</a>
+          <a href="#" data-hover>LinkedIn</a>
+          <a href="#" data-hover>YouTube</a>
+          <a href="#" data-hover>Behance</a>
+        </div>
+      </nav>
+    </div>
+    <div class="footer__name" data-split>2GEN MEDIA</div>
+    <div class="footer__bar">
+      <span>© 2026 2Gen Media. All rights reserved.</span>
+      <span>Creative agency — worldwide</span>
+    </div>
+  </footer>
+
+  <!-- GSAP + ScrollTrigger must load before anything that references them -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.3.11/dist/lenis.min.js"></script>
+  <script>
+    // smooth-scroll wiring — plain globals, no bundler/module syntax needed
+    (function () {
+      try {
+        gsap.registerPlugin(ScrollTrigger);
+        var lenis = new Lenis({ duration: 1.2, smoothWheel: true });
+        window.__lenis = lenis; // exposed so script.js can resync it after a window resize
+        lenis.on("scroll", ScrollTrigger.update);
+        gsap.ticker.add(function (time) { lenis.raf(time * 1000); });
+        gsap.ticker.lagSmoothing(0);
+      } catch (err) {
+        console.error("[2Gen Media] smooth scroll failed to start — falling back to native scroll.", err);
+      }
+    })();
+
+
+
+
+
+
+
+    
+  </script>
+  <script src="script.js"></script>
+  
+</body>
+</html>

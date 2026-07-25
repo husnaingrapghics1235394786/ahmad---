@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Asset Library — 2Gen Media</title>
+  <meta name="description" content="Free and premium prompts, video assets, templates and packs from 2Gen Media." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@200;300;400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="pages.css" />
+</head>
+<body>
+
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+
+  <header class="nav" id="nav">
+    <a href="index.html" class="nav__logo"><img src="2-removebg-preview.png" alt="2Gen Media logo" /></a>
+    <button class="nav__toggle" aria-expanded="false" aria-label="Open menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <nav class="nav__links">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="about.html">About</a>
+      <a href="assets.html">Library</a>
+    </nav>
+    <a href="contact.html" class="nav__cta" data-hover>Start a project</a>
+    <div class="nav__mobile" aria-hidden="true">
+      <nav class="nav__mobile-links">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="about.html">About</a>
+        <a href="assets.html">Library</a>
+      </nav>
+      <a href="contact.html" class="btn btn--solid nav__mobile-cta" data-hover>Start a project</a>
+    </div>
+  </header>
+
+  <!-- ================= PAGE HERO ================= -->
+  <section class="page-hero">
+    <span class="section-tag">✦ (01) — RESOURCE LIBRARY</span>
+    <h1 class="page-hero__title">Free & premium<br />assets to <em>create faster.</em></h1>
+    <p class="page-hero__sub">Prompts, video assets, templates and full packs —
+      pulled straight from our own production pipeline. Filter by price or
+      type below.</p>
+  </section>
+
+  <!-- ================= ASSETS ================= -->
+  <section class="assets" id="library">
+
+    <div class="filters filters--price">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="free">Free</button>
+      <button class="filter-btn" data-filter="premium">Premium</button>
+    </div>
+    <div class="subfilters filters--type">
+      <button class="subfilter-btn active" data-filter="all">All types</button>
+      <button class="subfilter-btn" data-filter="prompts">AI Prompts</button>
+      <button class="subfilter-btn" data-filter="video">Video Assets</button>
+      <button class="subfilter-btn" data-filter="templates">Templates</button>
+      <button class="subfilter-btn" data-filter="packs">Asset Packs</button>
+    </div>
+
+    <div class="assets-grid">
+
+      <article class="asset-card" data-price="free" data-type="prompts">
+        <div class="asset-card__top">
+          <span class="asset-card__tag asset-card__tag--free">FREE</span>
+          <span class="asset-card__type">Prompt Pack</span>
+        </div>
+        <h3>UGC Ad Prompts</h3>
+        <p>30 tested AI prompts for generating scroll-stopping UGC-style ad hooks.</p>
+        <div class="asset-card__meta"><span>TXT · 40KB</span><span>2.1k downloads</span></div>
+        <button class="asset-card__btn" data-hover>Get file ↗</button>
+      </article>
+
+      <article class="asset-card" data-price="premium" data-type="prompts">
+        <div class="asset-card__top">
+          <span class="asset-card__tag asset-card__tag--premium">PREMIUM</span>
+          <span class="asset-card__type">Prompt Pack</span>
+        </div>
+        <h3>Cinematic B-Roll Prompts</h3>
+        <p>80 production-grade prompts for photoreal cinematic B-roll across 12 industries.</p>
+        <div class="asset-card__meta"><span>TXT · 96KB</span><span>640 downloads</span></div>
+        <button class="asset-card__btn" data-hover>Get file ↗</button>
+      </article>
+
+      <article class="asset-card" data-price="free" data-type="video">
+        <div class="asset-card__top">
+          <span class="asset-card__tag asset-card__tag--free">FREE</span>
+          <span class="asset-card__type">Video Assets</span>
+        </div>
+        <h3>Transition SFX Pack</h3>
+        <p>25 whoosh, glitch and impact sound effects for punchy edit transitions.</p>
+        <div class="asset-card__meta"><span>WAV · 18MB</span><span>3.4k downloads</span></div>
+        <button class="asset-card__btn" data-hover>Get file ↗</button>
+      </article>
+
+      <article class="asset-card" data-price="premium" data-type="video">
+        <div class="asset-card__top">
+          <span class="asset-card__tag asset-card__tag--premium">PREMIUM</span>
+          <span class="asset-card__type">Video Assets</span>
+        </div>
+        <h3>LUT Collection Vol. 1</h3>
+        <p>18 color grades used across our own client work — moody, warm and clean sets.</p>
+        <div class="asset-card__meta"><span>CUBE · 4MB</span><span>810 downloads</span></div>
+        <button class="asset-card__btn" data-hover>Get file ↗</button>
+      </article>
+
+      <article class="asset-card" data-price="free" data-type="templates">
+        <div class="asset-card__top">
+          <span class="asset-card__tag asset-card__tag--free">FREE</span>
+          <span class="asset-card__type">Template</span>
+        </div>
+        <h3>Instagram Story Kit</h3>
+        <p>12 editable story templates sized for product drops and promos.</p>
+        <div class="asset-card__meta"><span>PSD · 22MB</span><span>1.8k downloads</span></div>
+        <button class="asset-card__btn" data-hover>Get file ↗</button>
+      </article>
+
+      <article class="asset-card" data-price="premium" data-type="templates">
+        <div class="asset-card__top">
+          <span class="asset-card__tag asset-card__tag--premium">PREMIUM</span>
+          <span class="asset-card__type">Template</span>
+        </div>
+        <h3>Premiere Ad Cut Template</h3>
+        <p>A full project file with our house edit structure, pre-built captions and SFX.</p>
+        <div class="asset-card__meta"><span>PRPROJ · 210MB</span><span>390 downloads</span></div>
+        <button class="asset-card__btn" data-hover>Get file ↗</button>
+      </article>
+
+      <article class="asset-card" data-price="free" data-type="templates">
+        <div class="asset-card__top">
+          <span class="asset-card__tag asset-card__tag--free">FREE</span>
+          <span class="asset-card__type">Template</span>
+        </div>
+        <h3>Thumbnail Text Kit</h3>
+        <p>Figma file with 20 bold thumbnail-text layouts used across our own channels.</p>
+        <div class="asset-card__meta"><span>FIG · 8MB</span><span>1.2k downloads</span></div>
+        <button class="asset-card__btn" data-hover>Get file ↗</button>
+      </article>
+
+      <article class="asset-card" data-price="premium" data-type="packs">
+        <div class="asset-card__top">
+          <span class="asset-card__tag asset-card__tag--premium">PREMIUM</span>
+          <span class="asset-card__type">Asset Pack</span>
+        </div>
+        <h3>Launch Campaign Bundle</h3>
+        <p>Everything for a product launch — ad templates, prompts, LUTs and captions, bundled.</p>
+        <div class="asset-card__meta"><span>ZIP · 640MB</span><span>220 downloads</span></div>
+        <button class="asset-card__btn" data-hover>Get file ↗</button>
+      </article>
+
+      <article class="asset-card" data-price="free" data-type="packs">
+        <div class="asset-card__top">
+          <span class="asset-card__tag asset-card__tag--free">FREE</span>
+          <span class="asset-card__type">Asset Pack</span>
+        </div>
+        <h3>Starter Brand Kit</h3>
+        <p>Fonts, a color palette generator sheet and a basic logo grid to get moving fast.</p>
+        <div class="asset-card__meta"><span>ZIP · 32MB</span><span>2.6k downloads</span></div>
+        <button class="asset-card__btn" data-hover>Get file ↗</button>
+      </article>
+
+      <article class="asset-card" data-price="premium" data-type="video">
+        <div class="asset-card__top">
+          <span class="asset-card__tag asset-card__tag--premium">PREMIUM</span>
+          <span class="asset-card__type">Video Assets</span>
+        </div>
+        <h3>Motion Overlay Pack</h3>
+        <p>40 4K light-leak, grain and glitch overlays for adding texture to flat footage.</p>
+        <div class="asset-card__meta"><span>MP4 · 1.2GB</span><span>510 downloads</span></div>
+        <button class="asset-card__btn" data-hover>Get file ↗</button>
+      </article>
+
+      <article class="asset-card" data-price="free" data-type="prompts">
+        <div class="asset-card__top">
+          <span class="asset-card__tag asset-card__tag--free">FREE</span>
+          <span class="asset-card__type">Prompt Pack</span>
+        </div>
+        <h3>Product Photography Prompts</h3>
+        <p>15 AI prompts for clean, studio-style product shots on any background.</p>
+        <div class="asset-card__meta"><span>TXT · 22KB</span><span>1.5k downloads</span></div>
+        <button class="asset-card__btn" data-hover>Get file ↗</button>
+      </article>
+
+      <article class="asset-card" data-price="premium" data-type="templates">
+        <div class="asset-card__top">
+          <span class="asset-card__tag asset-card__tag--premium">PREMIUM</span>
+          <span class="asset-card__type">Template</span>
+        </div>
+        <h3>Landing Page UI Kit</h3>
+        <p>A Figma component library matching our own web-development design system.</p>
+        <div class="asset-card__meta"><span>FIG · 46MB</span><span>470 downloads</span></div>
+        <button class="asset-card__btn" data-hover>Get file ↗</button>
+      </article>
+
+    </div>
+
+    <p class="empty-state" id="assetsEmpty" style="display:none;">No assets match that filter yet — try a different combination.</p>
+  </section>
+
+  <!-- ================= STRIP ================= -->
+  <section class="strip">
+    <div class="strip__grid">
+      <div><span class="strip__num" data-to="60" data-suffix="+">0</span><p class="strip__label">Free resources</p></div>
+      <div><span class="strip__num" data-to="20" data-suffix="+">0</span><p class="strip__label">Premium files</p></div>
+      <div><span class="strip__num" data-to="15" data-suffix="k+">0</span><p class="strip__label">Total downloads</p></div>
+      <div><span class="strip__num" data-to="4" data-suffix=".9★">0</span><p class="strip__label">Average rating</p></div>
+    </div>
+  </section>
+
+  <!-- ================= CTA ================= -->
+  <section class="cta">
+    <div class="cta__panel">
+      <div class="cta__grid">
+        <div class="cta__left">
+          <span class="section-tag section-tag--light">✦ (02) — WANT MORE?</span>
+          <h2 class="cta__title">Need something<br />we don't <em>have yet?</em></h2>
+          <p class="cta__sub">If you can't find what you need in the library,
+            tell us what you're working on — we'll point you in the right direction.</p>
+          <div class="cta__actions">
+            <a href="contact.html" class="btn btn--light" data-hover>Request an asset</a>
+            <a href="portfolio.html" class="btn btn--outline" data-hover>See our work</a>
+          </div>
+        </div>
+        <div class="cta__info">
+          <a href="mailto:hello@2genmedia.com" class="info-card" data-hover>
+            <span class="info-card__icon">✉</span>
+            <span><small>EMAIL</small><b>hello@2genmedia.com</b></span>
+          </a>
+          <div class="info-card">
+            <span class="info-card__icon">◎</span>
+            <span><small>LICENSE</small><b>Free for personal & client work</b></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <a href="index.html" class="footer__logo">2GEN<span>MEDIA</span></a>
+        <p>Cinematic AI video ads, high-impact websites and brand systems for
+          businesses ready to grow.</p>
+      </div>
+      <nav class="footer__cols">
+        <div class="footer__col">
+          <h4>Company</h4>
+          <a href="about.html" data-hover>About</a>
+          <a href="portfolio.html" data-hover>Work</a>
+          <a href="about.html#values" data-hover>Why Us</a>
+          <a href="index.html#testimonials" data-hover>Testimonials</a>
+        </div>
+        <div class="footer__col">
+          <h4>Services</h4>
+          <a href="services.html" data-hover>AI Video Ads</a>
+          <a href="services.html" data-hover>Web Development</a>
+          <a href="services.html" data-hover>Brand Identity</a>
+          <a href="services.html" data-hover>Social Design</a>
+        </div>
+        <div class="footer__col">
+          <h4>Library</h4>
+          <a href="assets.html" data-hover>AI Prompts</a>
+          <a href="assets.html" data-hover>Video Assets</a>
+          <a href="assets.html" data-hover>Templates</a>
+          <a href="assets.html" data-hover>Asset Packs</a>
+        </div>
+        <div class="footer__col">
+          <h4>Social</h4>
+          <a href="#" data-hover>Instagram</a>
+          <a href="#" data-hover>LinkedIn</a>
+          <a href="#" data-hover>YouTube</a>
+          <a href="#" data-hover>Behance</a>
+        </div>
+      </nav>
+    </div>
+    <div class="footer__name" data-split>2GEN MEDIA</div>
+    <div class="footer__bar">
+      <span>© 2026 2Gen Media. All rights reserved.</span>
+      <span>Creative agency — worldwide</span>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="pages.js"></script>
+  <script>
+    window.addEventListener("load", () => {
+      runBoot([
+        { fn: initCursor, label: "initCursor" },
+        { fn: initNav, label: "initNav" },
+        { fn: initGenericReveals, label: "initGenericReveals" },
+        { fn: () => initGridReveal(".asset-card"), label: "initGridReveal(.asset-card)" },
+        { fn: initCounters, label: "initCounters" },
+        { fn: initAssetFilters, label: "initAssetFilters" },
+        { fn: initFooterName, label: "initFooterName" }
+      ]);
+      safeInit(initResizeRecovery, "initResizeRecovery");
+      safeInit(() => ScrollTrigger.refresh(), "ScrollTrigger.refresh");
+    });
+  </script>
+</body>
+</html>

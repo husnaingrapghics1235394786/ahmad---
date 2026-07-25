@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio — 2Gen Media</title>
+  <meta name="description" content="Video ads, thumbnails, web development, social media branding and marketing work from 2Gen Media." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@200;300;400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="pages.css" />
+</head>
+<body>
+
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+
+  <header class="nav" id="nav">
+    <a href="index.html" class="nav__logo"><img src="2-removebg-preview.png" alt="2Gen Media logo" /></a>
+    <button class="nav__toggle" aria-expanded="false" aria-label="Open menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <nav class="nav__links">
+      <a href="services.html">Services</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="about.html">About</a>
+      <a href="assets.html">Library</a>
+    </nav>
+    <a href="contact.html" class="nav__cta" data-hover>Start a project</a>
+    <div class="nav__mobile" aria-hidden="true">
+      <nav class="nav__mobile-links">
+        <a href="services.html">Services</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="about.html">About</a>
+        <a href="assets.html">Library</a>
+      </nav>
+      <a href="contact.html" class="btn btn--solid nav__mobile-cta" data-hover>Start a project</a>
+    </div>
+  </header>
+
+  <!-- ================= PAGE HERO ================= -->
+  <section class="page-hero">
+    <span class="section-tag">✦ (01) — SELECTED WORK</span>
+    <h1 class="page-hero__title">Work across every<br />channel that <em>grows a brand.</em></h1>
+    <p class="page-hero__sub">Video ads, thumbnails, websites, social branding
+      and marketing — filter by category, then by the kind of business it was
+      built for.</p>
+  </section>
+
+  <!-- ================= PORTFOLIO ================= -->
+  <section class="portfolio" id="work">
+
+    <div class="filters">
+      <button class="filter-btn active" data-cat="all">All Work</button>
+      <button class="filter-btn" data-cat="video">Video Ads</button>
+      <button class="filter-btn" data-cat="thumbnails">Thumbnails</button>
+      <button class="filter-btn" data-cat="webdev">Web Dev</button>
+      <button class="filter-btn" data-cat="social">Social Media Branding</button>
+      <button class="filter-btn" data-cat="marketing">Marketing</button>
+    </div>
+    <div class="subfilters" id="subfilters"></div>
+
+    <div class="portfolio-grid" id="pfGrid">
+
+      <!-- VIDEO ADS -->
+      <article class="pf-card" data-cat="video" data-sub="Restaurant" data-cat-label="Video Ads · Restaurant"
+        data-title="Bella Notte — Launch Ad" data-desc="A 15-second cinematic AI ad built to launch a new Italian restaurant's opening week, driving reservations from day one."
+        data-stats="+38%:RESERVATIONS|15s:AD LENGTH|4d:TURNAROUND">
+        <div class="pf-card__img" data-c="1"><span class="pf-card__cat">Video Ads</span><span class="pf-card__hint">View case ↗</span></div>
+        <div class="pf-card__meta"><h4>Bella Notte — Launch Ad</h4><span>Restaurant</span></div>
+      </article>
+
+      <article class="pf-card" data-cat="video" data-sub="Real Estate" data-cat-label="Video Ads · Real Estate"
+        data-title="Hallmark Homes — Listing Reel" data-desc="A cinematic property walkthrough ad generated and edited for paid social, built for a luxury listing agency."
+        data-stats="+52%:LEAD CLICKS|30s:AD LENGTH|3d:TURNAROUND">
+        <div class="pf-card__img" data-c="3"><span class="pf-card__cat">Video Ads</span><span class="pf-card__hint">View case ↗</span></div>
+        <div class="pf-card__meta"><h4>Hallmark Homes — Listing Reel</h4><span>Real Estate</span></div>
+      </article>
+
+      <article class="pf-card" data-cat="video" data-sub="Fitness" data-cat-label="Video Ads · Fitness"
+        data-title="Pulse Studio — Membership Ad" data-desc="A high-energy AI-generated ad promoting a boutique gym's founding-member offer, cut for Reels and TikTok."
+        data-stats="+61%:SIGN-UPS|20s:AD LENGTH|2d:TURNAROUND">
+        <div class="pf-card__img" data-c="5"><span class="pf-card__cat">Video Ads</span><span class="pf-card__hint">View case ↗</span></div>
+        <div class="pf-card__meta"><h4>Pulse Studio — Membership Ad</h4><span>Fitness</span></div>
+      </article>
+
+      <article class="pf-card" data-cat="video" data-sub="E-commerce" data-cat-label="Video Ads · E-commerce"
+        data-title="Solara Skincare — UGC Ad" data-desc="A UGC-style product ad built entirely with AI-generated talent for an emerging skincare brand's paid launch."
+        data-stats="3.4x:ROAS|18s:AD LENGTH|4d:TURNAROUND">
+        <div class="pf-card__img" data-c="2"><span class="pf-card__cat">Video Ads</span><span class="pf-card__hint">View case ↗</span></div>
+        <div class="pf-card__meta"><h4>Solara Skincare — UGC Ad</h4><span>E-commerce</span></div>
+      </article>
+
+      <!-- THUMBNAILS -->
+      <article class="pf-card" data-cat="thumbnails" data-sub="Gaming" data-cat-label="Thumbnails · Gaming"
+        data-title="NightRaid — Thumbnail Set" data-desc="A set of 12 high-contrast gaming thumbnails designed to lift click-through on a growing YouTube channel."
+        data-stats="+44%:CTR|12:THUMBNAILS|1d:TURNAROUND">
+        <div class="pf-card__img" data-c="4"><span class="pf-card__cat">Thumbnails</span><span class="pf-card__hint">View case ↗</span></div>
+        <div class="pf-card__meta"><h4>NightRaid — Thumbnail Set</h4><span>Gaming</span></div>
+      </article>
+
+      <article class="pf-card" data-cat="thumbnails" data-sub="Podcast" data-cat-label="Thumbnails · Podcast"
+        data-title="The Long Game — Episode Art" data-desc="Consistent, brand-matched thumbnail templates built for a weekly business podcast's YouTube uploads."
+        data-stats="+29%:CTR|8:THUMBNAILS|1d:TURNAROUND">
+        <div class="pf-card__img" data-c="1"><span class="pf-card__cat">Thumbnails</span><span class="pf-card__hint">View case ↗</span></div>
+        <div class="pf-card__meta"><h4>The Long Game — Episode Art</h4><span>Podcast</span></div>
+      </article>
+
+      <article class="pf-card" data-cat="thumbnails" data-sub="Vlog" data-cat-label="Thumbnails · Vlog"
+        data-title="Wander & Co — Travel Vlog Set" data-desc="Bold, expressive thumbnails designed for a travel vlogger's weekly upload schedule."
+        data-stats="+35%:CTR|10:THUMBNAILS|2d:TURNAROUND">
+        <div class="pf-card__img" data-c="5"><span class="pf-card__cat">Thumbnails</span><span class="pf-card__hint">View case ↗</span></div>
+        <div class="pf-card__meta"><h4>Wander & Co — Travel Vlog Set</h4><span>Vlog</span></div>
+      </article>
+
+      <article class="pf-card" data-cat="thumbnails" data-sub="Tutorial" data-cat-label="Thumbnails · Tutorial"
+        data-title="CodeCraft — Tutorial Series" data-desc="Clean, information-dense thumbnails built for a coding tutorial channel's growing catalog."
+        data-stats="+22%:CTR|14:THUMBNAILS|2d:TURNAROUND">
+        <div class="pf-card__img" data-c="3"><span class="pf-card__cat">Thumbnails</span><span class="pf-card__hint">View case ↗</span></div>
+        <div class="pf-card__meta"><h4>CodeCraft — Tutorial Series</h4><span>Tutorial</span></div>
+      </article>
+
+      <!-- WEB DEV -->
+      <article class="pf-card" data-cat="webdev" data-sub="E-commerce" data-cat-label="Web Dev · E-commerce"
+        data-title="Solara Skincare — Storefront" data-desc="A fast, animated Shopify storefront built to match the brand's launch campaign and improve mobile conversion."
+        data-stats="+27%:CONVERSION|1.2s:LOAD TIME|3wk:BUILD TIME">
+        <div class="pf-card__img" data-c="2"><span class="pf-card__cat">Web Dev</span><span class="pf-card__hint">View case ↗</span></div>
+        <div class="pf-card__meta"><h4>Solara Skincare — Storefront</h4><span>E-commerce</span></div>
+      </article>
+
+      <article class="pf-card" data-cat="webdev" data-sub="Portfolio" data-cat-label="Web Dev · Portfolio"
+        data-title="Marlowe Studio — Portfolio Site" data-desc="An award-style animated portfolio site for an interior design studio, built with scroll-driven interactions."
+        data-stats="+3min:AVG SESSION|98:LIGHTHOUSE|2wk:BUILD TIME">
+        <div class="pf-card__img" data-c="4"><span class="pf-card__cat">Web Dev</span><span class="pf-card__hint">View case ↗</span></div>
+        <div class="pf-card__meta"><h4>Marlowe Studio — Portfolio Site</h4><span>Portfolio</span></div>
+      </article>
+
+      <article class="pf-card" data-cat="webdev" data-sub="SaaS" data-cat-label="Web Dev · SaaS"
+        data-title="Fluxboard — Product Site" data-desc="A conversion-focused marketing site for an early-stage SaaS product, built for a fast pre-launch waitlist push."
+        data-stats="+64%:WAITLIST SIGN-UPS|1.4s:LOAD TIME|3wk:BUILD TIME">
+        <div class="pf-card__img" data-c="1"><span class="pf-card__cat">Web Dev</span><span class="pf-card__hint">View case ↗</span></div>
+        <div class="pf-card__meta"><h4>Fluxboard — Product Site</h4><span>SaaS</span></div>
+      </article>
+
+      <article class="pf-card" data-cat="webdev" data-sub="Booking" data-cat-label="Web Dev · Booking"
+        data-title="Pulse Studio — Booking Site" data-desc="A class-booking website with live schedule integration, built for a boutique fitness studio."
+        data-stats="+41%:ONLINE BOOKINGS|1.6s:LOAD TIME|2wk:BUILD TIME">
+        <div class="pf-card__img" data-c="5"><span class="pf-card__cat">Web Dev</span><span class="pf-card__hint">View case ↗</span></div>
+        <div class="pf-card__meta"><h4>Pulse Studio — Booking Site</h4><span>Booking</span></div>
+      </article>
+
+      <!-- SOCIAL MEDIA BRANDING -->
+      <article class="pf-card" data-cat="social" data-sub="Auto Garage" data-cat-label="Social Media Branding · Auto Garage"
+        data-title="Torque & Co — Brand Refresh" data-desc="A full social identity refresh for a local auto garage — templates, highlight covers and a consistent grid system."
+        data-stats="+3.1x:FOLLOWER GROWTH|22:TEMPLATES|2wk:BUILD TIME">
+        <div class="pf-card__img" data-c="4"><span class="pf-card__cat">Social Branding</span><span class="pf-card__hint">View case ↗</span></div>
+        <div class="pf-card__meta"><h4>Torque & Co — Brand Refresh</h4><span>Auto Garage</span></div>
+      </article>
+
+      <article class="pf-card" data-cat="social" data-sub="Restaurant" data-cat-label="Social Media Branding · Restaurant"
+        data-title="Bella Notte — Social System" data-desc="A cohesive Instagram identity built for a restaurant's opening month, from grid layout to story templates."
+        data-stats="+2.6x:ENGAGEMENT|18:TEMPLATES|1wk:BUILD TIME">
+        <div class="pf-card__img" data-c="2"><span class="pf-card__cat">Social Branding</span><span class="pf-card__hint">View case ↗</span></div>
+        <div class="pf-card__meta"><h4>Bella Notte — Social System</h4><span>Restaurant</span></div>
+      </article>
+
+      <article class="pf-card" data-cat="social" data-sub="E-commerce" data-cat-label="Social Media Branding · E-commerce"
+        data-title="Solara Skincare — Feed Identity" data-desc="A full feed design system and content templates built to match the skincare brand's product launch."
+        data-stats="+48%:SAVES & SHARES|30:TEMPLATES|2wk:BUILD TIME">
+        <div class="pf-card__img" data-c="1"><span class="pf-card__cat">Social Branding</span><span class="pf-card__hint">View case ↗</span></div>
+        <div class="pf-card__meta"><h4>Solara Skincare — Feed Identity</h4><span>E-commerce</span></div>
+      </article>
+
+      <article class="pf-card" data-cat="social" data-sub="Perfume" data-cat-label="Social Media Branding · Perfume"
+        data-title="Ambre Noir — Launch Identity" data-desc="A moody, editorial social identity built for a niche perfume brand's debut collection launch."
+        data-stats="+3.8x:PROFILE VISITS|20:TEMPLATES|2wk:BUILD TIME">
+        <div class="pf-card__img" data-c="3"><span class="pf-card__cat">Social Branding</span><span class="pf-card__hint">View case ↗</span></div>
+        <div class="pf-card__meta"><h4>Ambre Noir — Launch Identity</h4><span>Perfume</span></div>
+      </article>
+
+      <!-- MARKETING -->
+      <article class="pf-card" data-cat="marketing" data-sub="Retail" data-cat-label="Marketing · Retail"
+        data-title="Northgate Retail — Seasonal Push" data-desc="A cross-channel seasonal campaign combining paid social, email and in-store promotion for a retail chain."
+        data-stats="+31%:FOOT TRAFFIC|6wk:CAMPAIGN|4:CHANNELS">
+        <div class="pf-card__img" data-c="5"><span class="pf-card__cat">Marketing</span><span class="pf-card__hint">View case ↗</span></div>
+        <div class="pf-card__meta"><h4>Northgate Retail — Seasonal Push</h4><span>Retail</span></div>
+      </article>
+
+      <article class="pf-card" data-cat="marketing" data-sub="Launch Campaign" data-cat-label="Marketing · Launch Campaign"
+        data-title="Fluxboard — Product Launch" data-desc="A full-funnel launch campaign for a SaaS product, from teaser ads through to a paid waitlist push."
+        data-stats="1,200+:WAITLIST SIGN-UPS|4wk:CAMPAIGN|3:CHANNELS">
+        <div class="pf-card__img" data-c="2"><span class="pf-card__cat">Marketing</span><span class="pf-card__hint">View case ↗</span></div>
+        <div class="pf-card__meta"><h4>Fluxboard — Product Launch</h4><span>Launch Campaign</span></div>
+      </article>
+
+      <article class="pf-card" data-cat="marketing" data-sub="Lead Gen" data-cat-label="Marketing · Lead Gen"
+        data-title="Hallmark Homes — Lead Gen" data-desc="A paid social lead-generation campaign for a real estate agency, paired with a dedicated landing page."
+        data-stats="+58%:QUALIFIED LEADS|5wk:CAMPAIGN|2:CHANNELS">
+        <div class="pf-card__img" data-c="1"><span class="pf-card__cat">Marketing</span><span class="pf-card__hint">View case ↗</span></div>
+        <div class="pf-card__meta"><h4>Hallmark Homes — Lead Gen</h4><span>Lead Gen</span></div>
+      </article>
+
+      <article class="pf-card" data-cat="marketing" data-sub="Local Business" data-cat-label="Marketing · Local Business"
+        data-title="Torque & Co — Local Awareness" data-desc="A hyper-local paid and organic campaign built to grow bookings for an independent auto garage."
+        data-stats="+2.4x:BOOKING CALLS|4wk:CAMPAIGN|3:CHANNELS">
+        <div class="pf-card__img" data-c="4"><span class="pf-card__cat">Marketing</span><span class="pf-card__hint">View case ↗</span></div>
+        <div class="pf-card__meta"><h4>Torque & Co — Local Awareness</h4><span>Local Business</span></div>
+      </article>
+
+    </div>
+
+    <p class="empty-state" id="pfEmpty" style="display:none;">Nothing in this category yet — try another filter.</p>
+  </section>
+
+  <!-- ================= QUICK-VIEW MODAL (reuses .modal styles from styles.css) ================= -->
+  <div class="modal" id="pfModal" aria-hidden="true">
+    <div class="modal__backdrop" data-close></div>
+    <div class="modal__box">
+      <button class="modal__x" data-close aria-label="Close">✕</button>
+      <div class="modal__media">
+        <div class="modal__shot" id="pfModalShot" data-c="1"></div>
+      </div>
+      <div class="modal__info">
+        <span class="modal__tag" id="pfModalTag"></span>
+        <h3 id="pfModalTitle"></h3>
+        <p id="pfModalDesc"></p>
+        <div class="modal__stats" id="pfModalStats"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= CTA ================= -->
+  <section class="cta">
+    <div class="cta__panel">
+      <div class="cta__grid">
+        <div class="cta__left">
+          <span class="section-tag section-tag--light">✦ (02) — LIKE WHAT YOU SEE?</span>
+          <h2 class="cta__title">Let's build your<br />next case <em>study.</em></h2>
+          <p class="cta__sub">Tell us about your brand and what you're trying
+            to grow — we'll suggest the right mix of video, web and social work.</p>
+          <div class="cta__actions">
+            <a href="contact.html" class="btn btn--light" data-hover>Start a project</a>
+            <a href="services.html" class="btn btn--outline" data-hover>See services</a>
+          </div>
+        </div>
+        <div class="cta__info">
+          <a href="mailto:hello@2genmedia.com" class="info-card" data-hover>
+            <span class="info-card__icon">✉</span>
+            <span><small>EMAIL</small><b>hello@2genmedia.com</b></span>
+          </a>
+          <div class="info-card">
+            <span class="info-card__icon">⚡</span>
+            <span><small>RESPONSE</small><b>Within one working day</b></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <a href="index.html" class="footer__logo">2GEN<span>MEDIA</span></a>
+        <p>Cinematic AI video ads, high-impact websites and brand systems for
+          businesses ready to grow.</p>
+      </div>
+      <nav class="footer__cols">
+        <div class="footer__col">
+          <h4>Company</h4>
+          <a href="about.html" data-hover>About</a>
+          <a href="portfolio.html" data-hover>Work</a>
+          <a href="about.html#values" data-hover>Why Us</a>
+          <a href="index.html#testimonials" data-hover>Testimonials</a>
+        </div>
+        <div class="footer__col">
+          <h4>Services</h4>
+          <a href="services.html" data-hover>AI Video Ads</a>
+          <a href="services.html" data-hover>Web Development</a>
+          <a href="services.html" data-hover>Brand Identity</a>
+          <a href="services.html" data-hover>Social Design</a>
+        </div>
+        <div class="footer__col">
+          <h4>Library</h4>
+          <a href="assets.html" data-hover>AI Prompts</a>
+          <a href="assets.html" data-hover>Video Assets</a>
+          <a href="assets.html" data-hover>Templates</a>
+          <a href="assets.html" data-hover>Asset Packs</a>
+        </div>
+        <div class="footer__col">
+          <h4>Social</h4>
+          <a href="#" data-hover>Instagram</a>
+          <a href="#" data-hover>LinkedIn</a>
+          <a href="#" data-hover>YouTube</a>
+          <a href="#" data-hover>Behance</a>
+        </div>
+      </nav>
+    </div>
+    <div class="footer__name" data-split>2GEN MEDIA</div>
+    <div class="footer__bar">
+      <span>© 2026 2Gen Media. All rights reserved.</span>
+      <span>Creative agency — worldwide</span>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="pages.js"></script>
+  <script>
+    window.addEventListener("load", () => {
+      runBoot([
+        { fn: initCursor, label: "initCursor" },
+        { fn: initNav, label: "initNav" },
+        { fn: initGenericReveals, label: "initGenericReveals" },
+        { fn: initPortfolioFilters, label: "initPortfolioFilters" },
+        { fn: initPortfolioModal, label: "initPortfolioModal" },
+        { fn: initFooterName, label: "initFooterName" }
+      ]);
+      safeInit(initResizeRecovery, "initResizeRecovery");
+      safeInit(() => ScrollTrigger.refresh(), "ScrollTrigger.refresh");
+    });
+  </script>
+</body>
+</html>
